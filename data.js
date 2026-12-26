@@ -342,6 +342,7 @@ export const ITINERARY_PRESETS = {
 export const I18N = {
   en: {
     protoBadge: "Illustrative Concept Prototype · Prepared by DynamicDuo LLC for City of Bakersfield RFQP 2026-12 (Not the official Visit Bakersfield website)",
+    protoBadgeShort: "Concept prototype · Not the official site",
     navExplore: "Things to Do",
     navItinerary: "Itinerary Builder",
     navEvents: "Events",
@@ -373,6 +374,7 @@ export const I18N = {
   },
   es: {
     protoBadge: "Prototipo Conceptual Ilustrativo · Preparado por DynamicDuo LLC para la RFQP 2026-12 de la Ciudad de Bakersfield (No es el sitio oficial)",
+    protoBadgeShort: "Prototipo conceptual · No es el sitio oficial",
     navExplore: "Qué Hacer",
     navItinerary: "Itinerario",
     navEvents: "Eventos",

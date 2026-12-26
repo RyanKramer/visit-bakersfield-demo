@@ -220,7 +220,13 @@ function applyLanguage(lang) {
   const dict = I18N[lang];
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.getAttribute('data-i18n');
-    if (dict[key]) el.textContent = dict[key];
+    if (!dict[key]) return;
+    if (key === 'heroTitle') {
+      const parts = dict[key].match(/[^.!?]+[.!?]?/g) || [dict[key]];
+      el.innerHTML = parts.map(p => `<span class="h1-line">${p.trim()}</span>`).join(' ');
+    } else {
+      el.textContent = dict[key];
+    }
   });
   const btn = document.getElementById('btn-lang');
   btn.textContent = lang === 'en' ? 'Español' : 'English';
@@ -247,14 +253,26 @@ document.getElementById('btn-textsize').addEventListener('click', (e) => {
 /* Mobile menu */
 const menuBtn = document.getElementById('mobile-menu-btn');
 const mainNav = document.getElementById('main-nav');
-menuBtn.addEventListener('click', () => {
-  const open = mainNav.classList.toggle('open');
+function setMenu(open) {
+  mainNav.classList.toggle('open', open);
   menuBtn.setAttribute('aria-expanded', String(open));
+  menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  const label = menuBtn.querySelector('.menu-label');
+  if (label) label.textContent = open ? 'Close' : 'Menu';
+  menuBtn.classList.toggle('is-open', open);
+}
+menuBtn.addEventListener('click', () => {
+  setMenu(!mainNav.classList.contains('open'));
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && mainNav.classList.contains('open')) {
+    setMenu(false);
+    menuBtn.focus();
+  }
 });
 mainNav.querySelectorAll('a').forEach(link => {
   link.addEventListener('click', () => {
-    mainNav.classList.remove('open');
-    menuBtn.setAttribute('aria-expanded', 'false');
+    setMenu(false);
   });
 });
 

@@ -16,18 +16,18 @@
 
   <div class="utility-bar" role="region" aria-label="Prototype disclosure and accessibility controls">
     <div class="container utility-inner">
-      <p class="proto-notice" data-i18n="protoBadge">Illustrative Concept Prototype · Prepared by DynamicDuo LLC for City of Bakersfield RFQP 2026-12 (Not the official Visit Bakersfield website)</p>
+      <p class="proto-notice"><span class="proto-full" data-i18n="protoBadge">Illustrative Concept Prototype · Prepared by DynamicDuo LLC for City of Bakersfield RFQP 2026-12 (Not the official Visit Bakersfield website)</span><span class="proto-short" data-i18n="protoBadgeShort">Concept prototype · Not the official site</span></p>
       <div class="a11y-controls">
         <button type="button" class="util-btn" id="btn-lang" aria-pressed="false">Español</button>
-        <button type="button" class="util-btn" id="btn-contrast" aria-pressed="false">High Contrast</button>
-        <button type="button" class="util-btn" id="btn-textsize" aria-pressed="false">Larger Text (A+)</button>
+        <button type="button" class="util-btn" id="btn-contrast" aria-pressed="false" aria-label="High contrast"><span class="util-full">High Contrast</span><span class="util-short" aria-hidden="true">Contrast</span></button>
+        <button type="button" class="util-btn" id="btn-textsize" aria-pressed="false" aria-label="Larger text A+"><span class="util-full">Larger Text (A+)</span><span class="util-short" aria-hidden="true">A+</span></button>
       </div>
     </div>
   </div>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Visit Bakersfield Concept Prototype Home">
+      <a class="brand" href="#top" aria-label="Visit Bakersfield California Concept Demo, home">
         <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
           <rect width="48" height="48" rx="12" fill="#1B2B4B"/>
           <circle cx="24" cy="19" r="9" fill="#E48F3A"/>
@@ -40,8 +40,9 @@
         </span>
       </a>
 
-      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="main-nav">
-        Menu
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="menu-label">Menu</span>
       </button>
 
       <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
@@ -65,7 +66,7 @@
         <div class="hero-grid">
           <div>
             <span class="eyebrow" data-i18n="heroEyebrow">Bakersfield, California · Where the Sierra Meets the Valley</span>
-            <h1 id="hero-heading" data-i18n="heroTitle">Sunlit Valley. Iconic Sound. Unforgettable Tables.</h1>
+            <h1 id="hero-heading" data-i18n="heroTitle"><span class="h1-line">Sunlit Valley.</span> <span class="h1-line">Iconic Sound.</span> <span class="h1-line">Unforgettable Tables.</span></h1>
             <p class="hero-lead" data-i18n="heroSubtitle">Discover America's capital of Basque dining, the birthplace of the Bakersfield Sound, 32 miles of Kern River trails, and championship venues—two hours north of Los Angeles.</p>
             <div class="hero-actions">
               <a href="#explore" class="btn btn-primary" data-i18n="ctaExplore">Explore Things to Do</a>
@@ -183,8 +184,8 @@
         </div>
 
         <div class="preset-bar">
+          <p class="preset-label">Curated Weekends</p>
           <div class="chip-group" role="group" aria-label="Load a curated weekend itinerary">
-            <strong style="align-self:center;font-size:0.88rem;color:var(--indigo);margin-right:4px;">Curated Weekends:</strong>
             <button type="button" class="chip preset-btn" data-preset="basque" aria-pressed="true">Basque &amp; Honky-Tonk</button>
             <button type="button" class="chip preset-btn" data-preset="family" aria-pressed="false">Family &amp; Outdoors</button>
             <button type="button" class="chip preset-btn" data-preset="foodie" aria-pressed="false">Trails &amp; Culinary</button>
