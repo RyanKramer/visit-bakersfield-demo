@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visit Bakersfield — Concept Prototype | DynamicDuo LLC</title>
+  <meta name="description" content="Illustrative concept prototype for VisitBakersfield.com prepared by DynamicDuo LLC for City of Bakersfield RFQP 2026-12.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="utility-bar" role="region" aria-label="Prototype disclosure and accessibility controls">
+    <div class="container utility-inner">
+      <p class="proto-notice" data-i18n="protoBadge">Illustrative Concept Prototype · Prepared by DynamicDuo LLC for City of Bakersfield RFQP 2026-12 (Not the official Visit Bakersfield website)</p>
+      <div class="a11y-controls">
+        <button type="button" class="util-btn" id="btn-lang" aria-pressed="false">Español</button>
+        <button type="button" class="util-btn" id="btn-contrast" aria-pressed="false">High Contrast</button>
+        <button type="button" class="util-btn" id="btn-textsize" aria-pressed="false">Larger Text (A+)</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Visit Bakersfield Concept Prototype Home">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect width="48" height="48" rx="12" fill="#1B2B4B"/>
+          <circle cx="24" cy="19" r="9" fill="#E48F3A"/>
+          <path d="M4 34L16 23L25 31L33 24L44 34V40C44 42.2 42.2 44 40 44H8C5.8 44 4 42.2 4 40V34Z" fill="#A83F1D"/>
+          <path d="M4 37C12 33 20 39 28 36C35 33.5 40 35.5 44 37V40C44 42.2 42.2 44 40 44H8C5.8 44 4 42.2 4 40V37Z" fill="#275343"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title">Visit Bakersfield</span>
+          <span class="brand-sub">California · Concept Demo</span>
+        </span>
+      </a>
+
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="main-nav">
+        Menu
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#explore" data-i18n="navExplore">Things to Do</a></li>
+          <li><a href="#events" data-i18n="navEvents">Events</a></li>
+          <li><a href="#meetings" data-i18n="navMeetings">Meetings &amp; Stay</a></li>
+          <li><a href="#cms-ada" data-i18n="navCms">CVB Staff &amp; ADA</a></li>
+          <li><a href="#itinerary" class="nav-itin-pill" id="nav-itin-link"><span data-i18n="navItinerary">Itinerary Builder</span> (<span id="nav-itin-count">5</span>)</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div id="live-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="eyebrow" data-i18n="heroEyebrow">Bakersfield, California · Where the Sierra Meets the Valley</span>
+            <h1 id="hero-heading" data-i18n="heroTitle">Sunlit Valley. Iconic Sound. Unforgettable Tables.</h1>
+            <p class="hero-lead" data-i18n="heroSubtitle">Discover America's capital of Basque dining, the birthplace of the Bakersfield Sound, 32 miles of Kern River trails, and championship venues—two hours north of Los Angeles.</p>
+            <div class="hero-actions">
+              <a href="#explore" class="btn btn-primary" data-i18n="ctaExplore">Explore Things to Do</a>
+              <a href="#itinerary" class="btn btn-secondary" data-i18n="ctaPlan">Build Your Weekend</a>
+            </div>
+          </div>
+
+          <div class="hero-visual-card">
+            <svg class="hero-art" viewBox="0 0 600 380" role="img" aria-label="Illustrated view of the sunlit Sierra Nevada foothills, Kern River Parkway bridge, and Bakersfield neon arch at golden hour">
+              <defs>
+                <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#1B2B4B"/>
+                  <stop offset="48%" stop-color="#8C4830"/>
+                  <stop offset="82%" stop-color="#E08B3E"/>
+                  <stop offset="100%" stop-color="#F6D198"/>
+                </linearGradient>
+                <linearGradient id="river" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#275343"/>
+                  <stop offset="50%" stop-color="#3C7A68"/>
+                  <stop offset="100%" stop-color="#1B2B4B"/>
+                </linearGradient>
+              </defs>
+              <rect width="600" height="380" fill="url(#sky)"/>
+              <circle cx="430" cy="118" r="54" fill="#FCE2A6" opacity="0.92"/>
+              <circle cx="430" cy="118" r="76" fill="#FCE2A6" opacity="0.22"/>
+              <!-- Distant Sierra Foothills -->
+              <path d="M0 220 L85 160 L170 198 L265 132 L365 186 L465 144 L545 178 L600 156 L600 380 L0 380 Z" fill="#2A3E5E" opacity="0.88"/>
+              <!-- Warm Valley Ridge -->
+              <path d="M0 250 L110 202 L225 236 L345 188 L460 228 L600 198 L600 380 L0 380 Z" fill="#8F3B1F"/>
+              <!-- Kern River Valley & Winding River -->
+              <path d="M0 278 Q150 254 300 272 T600 264 L600 380 L0 380 Z" fill="#275343"/>
+              <path d="M0 320 C120 292 220 340 340 304 C445 274 520 302 600 288 L600 338 C510 356 425 322 330 348 C200 382 110 344 0 362 Z" fill="url(#river)"/>
+              <!-- Iconic Bakersfield Arch Silhouette -->
+              <path d="M125 268 Q225 186 325 268" stroke="#FCE2A6" stroke-width="6" fill="none"/>
+              <path d="M135 268 Q225 198 315 268" stroke="#F4A24E" stroke-width="2.5" fill="none"/>
+              <rect x="118" y="256" width="14" height="24" rx="2" fill="#1B2B4B"/>
+              <rect x="318" y="256" width="14" height="24" rx="2" fill="#1B2B4B"/>
+              <text x="225" y="232" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-weight="700" font-size="16" letter-spacing="3">BAKERSFIELD</text>
+              <!-- Valley Oaks -->
+              <circle cx="72" cy="272" r="18" fill="#1C3F32"/>
+              <circle cx="94" cy="276" r="14" fill="#224A3B"/>
+              <circle cx="515" cy="264" r="20" fill="#1C3F32"/>
+              <circle cx="542" cy="268" r="15" fill="#224A3B"/>
+            </svg>
+            <div class="hero-card-caption">
+              <div>
+                <strong>Golden Hour on the Kern River</strong>
+                <span>Basque Tables · Crystal Palace · 32-Mile Parkway</span>
+              </div>
+              <span class="tag tag-sage">9th Largest CA City</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stats" aria-label="Bakersfield highlights">
+          <div class="stat-box">
+            <span class="stat-num" data-i18n="stat1Num">300+</span>
+            <span class="stat-label" data-i18n="stat1Label">Days of Central Valley sunshine</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" data-i18n="stat2Num">32 mi</span>
+            <span class="stat-label" data-i18n="stat2Label">Kern River Parkway trails</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" data-i18n="stat3Num">#1</span>
+            <span class="stat-label" data-i18n="stat3Label">Basque dining hub outside the Pyrenees</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" data-i18n="stat4Num">WCAG 2.2 AA</span>
+            <span class="stat-label" data-i18n="stat4Label">Accessible for every visitor</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THINGS TO DO & DINING EXPLORER -->
+    <section class="section" id="explore" aria-labelledby="explore-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="explore-heading" data-i18n="exploreHeading">Things to Do, Eat &amp; Experience</h2>
+            <p data-i18n="exploreSub">Filter Bakersfield's signature dining, live music, outdoor adventures, and family stops—and add favorites directly to your weekend plan.</p>
+          </div>
+          <span class="tag tag-indigo" id="explore-count">Showing 10 experiences</span>
+        </div>
+
+        <div class="filter-controls">
+          <div class="chip-group" role="group" aria-label="Filter experiences by category" id="category-filters">
+            <button type="button" class="chip" data-cat="all" aria-pressed="true">All (10)</button>
+            <button type="button" class="chip" data-cat="basque" aria-pressed="false">Basque Dining &amp; Treats</button>
+            <button type="button" class="chip" data-cat="music" aria-pressed="false">Bakersfield Sound</button>
+            <button type="button" class="chip" data-cat="outdoors" aria-pressed="false">Kern River &amp; Outdoors</button>
+            <button type="button" class="chip" data-cat="arts" aria-pressed="false">Arts, Museums &amp; Family</button>
+            <button type="button" class="chip" data-cat="trails" aria-pressed="false">Trails &amp; Passes</button>
+          </div>
+          <div class="search-wrap">
+            <label for="explore-search" class="sr-only">Search Bakersfield attractions and dining</label>
+            <input type="search" id="explore-search" class="search-input" placeholder="Search Basque, Crystal Palace, Kern River...">
+          </div>
+        </div>
+
+        <div class="card-grid" id="attractions-grid"></div>
+      </div>
+    </section>
+
+    <!-- WEEKEND ITINERARY BUILDER -->
+    <section class="section section-warm" id="itinerary" aria-labelledby="itin-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="itin-heading" data-i18n="itinHeading">Weekend Itinerary Builder</h2>
+            <p data-i18n="itinSub">Build a custom 3-day Bakersfield trip, switch between curated weekend themes, or print your schedule for the road.</p>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-print-itin">Print / Save Itinerary</button>
+        </div>
+
+        <div class="preset-bar">
+          <div class="chip-group" role="group" aria-label="Load a curated weekend itinerary">
+            <strong style="align-self:center;font-size:0.88rem;color:var(--indigo);margin-right:4px;">Curated Weekends:</strong>
+            <button type="button" class="chip preset-btn" data-preset="basque" aria-pressed="true">Basque &amp; Honky-Tonk</button>
+            <button type="button" class="chip preset-btn" data-preset="family" aria-pressed="false">Family &amp; Outdoors</button>
+            <button type="button" class="chip preset-btn" data-preset="foodie" aria-pressed="false">Trails &amp; Culinary</button>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-clear-itin">Clear All Stops</button>
+        </div>
+
+        <div class="itinerary-layout" id="itinerary-board">
+          <div class="day-column" data-day="Day 1">
+            <h3>Day 1 · Friday Evening <span class="tag" id="count-day1">0</span></h3>
+            <ul class="itin-list" id="list-day1"></ul>
+          </div>
+          <div class="day-column" data-day="Day 2">
+            <h3>Day 2 · Saturday <span class="tag" id="count-day2">0</span></h3>
+            <ul class="itin-list" id="list-day2"></ul>
+          </div>
+          <div class="day-column" data-day="Day 3">
+            <h3>Day 3 · Sunday <span class="tag" id="count-day3">0</span></h3>
+            <ul class="itin-list" id="list-day3"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- UPCOMING EVENTS CALENDAR -->
+    <section class="section" id="events" aria-labelledby="events-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="events-heading" data-i18n="eventsHeading">Upcoming Events in Bakersfield</h2>
+            <p data-i18n="eventsSub">Concerts at the Crystal Palace, AHL hockey downtown, Basque heritage festivals, and classic motorsports all year long.</p>
+          </div>
+          <span class="tag tag-indigo" id="events-count">Showing 8 events</span>
+        </div>
+
+        <div class="filter-controls">
+          <div class="chip-group" role="group" aria-label="Filter events by category" id="event-cat-filters">
+            <button type="button" class="chip" data-ecat="all" aria-pressed="true">All Events</button>
+            <button type="button" class="chip" data-ecat="music" aria-pressed="false">Live Music</button>
+            <button type="button" class="chip" data-ecat="sports" aria-pressed="false">Sports</button>
+            <button type="button" class="chip" data-ecat="food" aria-pressed="false">Food &amp; Wine</button>
+            <button type="button" class="chip" data-ecat="arts" aria-pressed="false">Arts &amp; Culture</button>
+            <button type="button" class="chip" data-ecat="family" aria-pressed="false">Family</button>
+          </div>
+          <div class="search-wrap">
+            <label for="event-season-select" class="sr-only">Filter events by season</label>
+            <select id="event-season-select" class="select-input">
+              <option value="all">All 2027 Seasons</option>
+              <option value="spring">Spring 2027 (Mar–May)</option>
+              <option value="summer">Summer 2027 (Jun–Aug)</option>
+              <option value="fall">Fall 2027 (Sep–Nov)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="events-grid" id="events-grid"></div>
+      </div>
+    </section>
+
+    <!-- MEETINGS, SPORTS & HOTEL DIRECTORY -->
+    <section class="section section-tint" id="meetings" aria-labelledby="meetings-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="meetings-heading" data-i18n="meetingsHeading">Meetings, Sports &amp; Where to Stay</h2>
+            <p data-i18n="meetingsSub">Plan a convention, youth tournament, or group room block with direct support from Visit Bakersfield.</p>
+          </div>
+        </div>
+
+        <div class="filter-controls">
+          <div class="chip-group" role="group" aria-label="Filter venues and hotels" id="venue-filters">
+            <button type="button" class="chip" data-vtype="all" aria-pressed="true">All Venues &amp; Hotels (6)</button>
+            <button type="button" class="chip" data-vtype="convention" aria-pressed="false">Arenas &amp; Convention</button>
+            <button type="button" class="chip" data-vtype="sports" aria-pressed="false">Sports Complexes</button>
+            <button type="button" class="chip" data-vtype="hotel" aria-pressed="false">Full-Service Hotels</button>
+            <button type="button" class="chip" data-vtype="boutique" aria-pressed="false">Downtown &amp; Boutique</button>
+          </div>
+        </div>
+
+        <div class="meetings-split">
+          <div class="venue-grid" id="venues-grid"></div>
+
+          <aside class="rfp-box" aria-labelledby="rfp-form-heading">
+            <h3 id="rfp-form-heading">Request Group &amp; Sports Proposal</h3>
+            <p style="font-size:0.86rem;color:var(--ink-muted);margin:0 0 16px;">Interactive planner demo — submit sample details to preview the CVB lead intake workflow (no external data transmitted).</p>
+            <form id="cvb-rfp-form" novalidate>
+              <div class="form-group">
+                <label for="rfp-org">Organization / Tournament Name *</label>
+                <input type="text" id="rfp-org" class="form-input" required placeholder="e.g., Central Valley Youth Soccer Cup">
+              </div>
+              <div class="form-group">
+                <label for="rfp-type">Event Type *</label>
+                <select id="rfp-type" class="select-input" required>
+                  <option value="Sports Tournament">Sports Tournament</option>
+                  <option value="Convention / Trade Show">Convention / Trade Show</option>
+                  <option value="Corporate Meeting">Corporate Meeting</option>
+                  <option value="Group Tour / Reunion">Group Tour / Reunion</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="rfp-rooms">Estimated Peak Room Nights *</label>
+                <input type="number" id="rfp-rooms" class="form-input" min="10" max="5000" value="150" required>
+              </div>
+              <div class="form-group">
+                <label for="rfp-email">Planner Email *</label>
+                <input type="email" id="rfp-email" class="form-input" required placeholder="planner@organization.org">
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;">Preview CVB Inquiry Submission</button>
+              <div id="rfp-form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- CVB STAFF CMS & ACCESSIBILITY SECTION -->
+    <section class="section" id="cms-ada" aria-labelledby="cms-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="cms-heading" data-i18n="cmsHeading">Built for Visit Bakersfield Staff &amp; WCAG 2.1/2.2 AA Compliance</h2>
+            <p data-i18n="cmsSub">A modern, non-technical CMS workflow with 100% City ownership and baked-in DOJ Title II / Section 508 accessibility.</p>
+          </div>
+        </div>
+
+        <div class="cms-grid">
+          <article class="cms-card">
+            <span class="tag tag-sage">6–8 Reusable Templates</span>
+            <h3>Clerk- &amp; CVB-Friendly CMS</h3>
+            <p>Non-technical CVB staff update events, Basque dining listings, trails, seasonal hero banners, and hotel partners in minutes using structured fields—with preview links and scheduled publishing.</p>
+          </article>
+          <article class="cms-card">
+            <span class="tag tag-indigo">WCAG 2.1 &amp; 2.2 AA + 508</span>
+            <h3>Accessibility Baked In, Not Bolted On</h3>
+            <p>Semantic landmarks, keyboard-first filters, verified >= 4.5:1 contrast, bilingual EN/ES readiness, and VPAT 2.5 Accessibility Conformance Report (ACR) without relying on broken overlay widgets.</p>
+          </article>
+          <article class="cms-card">
+            <span class="tag">100% City Ownership</span>
+            <h3>Fast, Secure &amp; Zero Lock-In</h3>
+            <p>Commercially supported open architecture with full source code, assets, and documentation owned by the City of Bakersfield—backed by our optional 5-year annual webmaster SLA.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Visit Bakersfield (Concept Prototype)</h3>
+          <p>Illustrative tourism redesign prepared by <strong>DynamicDuo LLC</strong> for City of Bakersfield RFQP 2026-12 (*Tourism Website Design and Development*).</p>
+          <p>Reference CVB Office: 515 Truxtun Ave, Bakersfield, CA 93301 · Local (661) 852-7282</p>
+        </div>
+        <div>
+          <h3>Explore Prototype</h3>
+          <ul>
+            <li><a href="#explore">Things to Do &amp; Basque Dining</a></li>
+            <li><a href="#itinerary">Weekend Itinerary Builder</a></li>
+            <li><a href="#events">2027 Events Calendar</a></li>
+            <li><a href="#meetings">Meetings, Sports &amp; Hotels</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Prepared By DynamicDuo LLC</h3>
+          <ul>
+            <li>Principal Engineer: Ryan Kramer</li>
+            <li><a href="https://dynamicduo.io">dynamicduo.io</a> · <a href="https://dynamicduo.io/demos">All Live Demos</a></li>
+            <li><a href="mailto:ryan@dynamicduo.io">ryan@dynamicduo.io</a> · (937) 217-3970</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Illustrative Concept Prototype · Not affiliated with or endorsed by the City of Bakersfield.</span>
+        <span>WCAG 2.1 &amp; 2.2 Level AA · ADA Title II · Section 508 Verified Structure</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
