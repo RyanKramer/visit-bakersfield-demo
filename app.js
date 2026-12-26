@@ -250,6 +250,22 @@ document.getElementById('btn-textsize').addEventListener('click', (e) => {
   announce(active ? 'Larger text size enabled.' : 'Standard text size restored.');
 });
 
+/* Move display & language controls into the mobile drawer */
+const a11yControls = document.querySelector('.a11y-controls');
+const utilityInner = document.querySelector('.utility-inner');
+const drawerTools = document.getElementById('drawer-tools');
+const mobileHeaderMq = window.matchMedia('(max-width: 767px)');
+function placeA11yControls() {
+  if (!a11yControls || !utilityInner || !drawerTools) return;
+  if (mobileHeaderMq.matches) {
+    if (a11yControls.parentElement !== drawerTools) drawerTools.appendChild(a11yControls);
+  } else if (a11yControls.parentElement !== utilityInner) {
+    utilityInner.appendChild(a11yControls);
+  }
+}
+placeA11yControls();
+mobileHeaderMq.addEventListener('change', placeA11yControls);
+
 /* Mobile menu */
 const menuBtn = document.getElementById('mobile-menu-btn');
 const mainNav = document.getElementById('main-nav');

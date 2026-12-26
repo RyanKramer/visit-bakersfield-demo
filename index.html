@@ -42,6 +42,7 @@
 
       <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
         <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="menu-close-icon" aria-hidden="true">×</span>
         <span class="menu-label">Menu</span>
       </button>
 
@@ -51,8 +52,11 @@
           <li><a href="#events" data-i18n="navEvents">Events</a></li>
           <li><a href="#meetings" data-i18n="navMeetings">Meetings &amp; Stay</a></li>
           <li><a href="#cms-ada" data-i18n="navCms">CVB Staff &amp; ADA</a></li>
-          <li><a href="#itinerary" class="nav-itin-pill" id="nav-itin-link"><span data-i18n="navItinerary">Itinerary Builder</span> (<span id="nav-itin-count">5</span>)</a></li>
+          <li><a href="#itinerary" class="nav-itin-pill" id="nav-itin-link"><span data-i18n="navItinerary">Itinerary Builder</span><span class="nav-count">(<span id="nav-itin-count">5</span>)</span></a></li>
         </ul>
+        <div class="drawer-tools" id="drawer-tools">
+          <p class="drawer-tools-label" id="drawer-tools-label" data-i18n="displayLanguage">Display &amp; Language</p>
+        </div>
       </nav>
     </div>
   </header>
